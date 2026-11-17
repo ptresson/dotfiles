@@ -68,6 +68,7 @@
         "format": "{icon}",
         "show-empty": false,
         "format-icons": ["", ""],
+         "on-click": "swaymsg scratchpad show",
         "tooltip": true,
         "tooltip-format": "{app}: {title}"
     },
