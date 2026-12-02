@@ -302,7 +302,6 @@ bindsym $mod+Ctrl+p mode "present"
 
 bindsym $mod+Shift+f exec firefox
 bindsym $mod+Shift+t exec thunderbird
-bindsym $mod+Shift+s exec spotify
 bindsym $mod+Shift+a exec gnome-calculator
 bindsym $mod+Shift+g exec qgis
 bindsym $mod+Shift+Return exec nautilus
@@ -312,6 +311,7 @@ bindsym $mod+Shift+v exec vlc
 bindsym $mod+Shift+z exec zathura
 bindsym $mod+z exec zathura
 ## get signal working across platforms
+bindsym $mod+Shift+s exec signal-desktop --password-store="gnome-libsecret"
 bindsym $mod+Shift+i exec signal-desktop --password-store="gnome-libsecret"
 bindsym Print exec shotman --capture region
 # for_window [app_id="nautilus"] border none
